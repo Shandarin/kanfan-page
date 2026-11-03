@@ -1,5 +1,5 @@
 (function () {
-    const API_ENDPOINT = "https://api.kanfan.site/test";
+    const API_ENDPOINT = "https://api.kanfan.app/test";
     const SUPABASE_URL = "https://ikriqgjylpbwqihwpsho.supabase.co";
     const SUPABASE_ANON_KEY = "sb_publishable_xdQsvfTfJEwfNjF5KYvxLA_y4QiKqFo";
     const STORAGE_KEYS = {
