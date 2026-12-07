@@ -1656,10 +1656,10 @@
             "home.proof.langs": "20+ languages",
             "home.featuresEyebrow": "Built for browser reading",
             "home.featuresTitle": "Translation that stays close to the page",
-            "home.feature.ocrTitle": "Smart OCR",
-            "home.feature.ocrDesc": "Recognizes manga text and speech bubbles without leaving the page.",
-            "home.feature.cleanTitle": "Clean Rendering",
-            "home.feature.cleanDesc": "Places translated text back into the image with readable layout.",
+            "home.feature.ocrTitle": "Text recognition",
+            "home.feature.ocrDesc": "Picks up lettering in speech bubbles and across the page.",
+            "home.feature.cleanTitle": "In-place translation",
+            "home.feature.cleanDesc": "Read the translation right in the original panels.",
             "home.feature.langTitle": "Account Sync",
             "home.feature.langDesc": "Keeps auth, quota, and billing connected between web and extension.",
             "home.pricingEyebrow": "Plans",
@@ -1672,7 +1672,7 @@
             "home.qa.googleVisionKey.question": "How to create a google vision cloud api key?",
             "home.qa.googleVisionKey.answer": "Watch this video",
             "home.qa.googleVisionKey.restrictions": "When creating the API key, set Application restrictions to None.",
-            "try.eyebrow": "Try it on one image",
+            "try.eyebrow": "Try it",
             "try.title": "Preview manga translation",
             "try.desc": "Upload a single image to test the same quota, auth, fingerprint, and rendering path used by the extension.",
             "try.dropTitle": "Upload PNG, JPG, or WebP",
@@ -1705,10 +1705,10 @@
             "home.proof.langs": "20+ 语言",
             "home.featuresEyebrow": "为浏览器阅读而做",
             "home.featuresTitle": "翻译结果贴近原页面",
-            "home.feature.ocrTitle": "智能 OCR",
-            "home.feature.ocrDesc": "识别漫画文字与气泡，不需要离开当前页面。",
-            "home.feature.cleanTitle": "清爽渲染",
-            "home.feature.cleanDesc": "把译文重新放回图片中，排版清晰易读。",
+            "home.feature.ocrTitle": "文字识别",
+            "home.feature.ocrDesc": "直接识别漫画里的对白和旁白。",
+            "home.feature.cleanTitle": "原图阅读",
+            "home.feature.cleanDesc": "译文显示在原来的位置，顺着分镜就能读。",
             "home.feature.langTitle": "账号同步",
             "home.feature.langDesc": "网页与扩展共用登录、额度和订阅状态。",
             "home.pricingEyebrow": "套餐",
@@ -1716,7 +1716,7 @@
             "home.plan.paidNoDuplicate": "本地保存翻译结果",
             "home.plan.paidColoredText": "彩色背景文字框渲染",
             "home.plan.paidQuality": "最佳质量，更快速度",
-            "try.eyebrow": "单图试用",
+            "try.eyebrow": "试一下",
             "try.title": "预览漫画翻译",
             "try.desc": "上传一张图片，体验与扩展一致的额度、登录、指纹和渲染链路。",
             "try.dropTitle": "上传 PNG、JPG 或 WebP",
@@ -1749,10 +1749,10 @@
             "home.proof.langs": "20+ 語言",
             "home.featuresEyebrow": "為瀏覽器閱讀而做",
             "home.featuresTitle": "翻譯結果貼近原頁面",
-            "home.feature.ocrTitle": "智慧 OCR",
-            "home.feature.ocrDesc": "辨識漫畫文字與對話框，不需要離開目前頁面。",
-            "home.feature.cleanTitle": "清爽渲染",
-            "home.feature.cleanDesc": "把譯文重新放回圖片中，排版清晰易讀。",
+            "home.feature.ocrTitle": "文字辨識",
+            "home.feature.ocrDesc": "直接辨識漫畫裡的對白和旁白。",
+            "home.feature.cleanTitle": "原圖閱讀",
+            "home.feature.cleanDesc": "譯文顯示在原來的位置，順著分鏡就能讀。",
             "home.feature.langTitle": "帳號同步",
             "home.feature.langDesc": "網頁與擴充共用登入、額度和訂閱狀態。",
             "home.pricingEyebrow": "方案",
@@ -1760,7 +1760,7 @@
             "home.plan.paidNoDuplicate": "本地保存翻譯結果",
             "home.plan.paidColoredText": "彩色背景文字框渲染",
             "home.plan.paidQuality": "最佳品質，更快速度",
-            "try.eyebrow": "單圖試用",
+            "try.eyebrow": "試一下",
             "try.title": "預覽漫畫翻譯",
             "try.desc": "上傳一張圖片，體驗與擴充一致的額度、登入、指紋和渲染鏈路。",
             "try.dropTitle": "上傳 PNG、JPG 或 WebP",
@@ -1906,6 +1906,12 @@
 
     const BYOK_MARKETING_TRANSLATIONS = {
         en: {
+            "try.uploadImage": "Upload an image to translate",
+            "home.brandSubtitle": "uncensored manga translator",
+            "home.heroTitle": "Read raw manga right in your browser",
+            "home.featuresHeading": "Features",
+            "home.feature.uncensoredTitle": "Uncensored",
+            "home.uncensored": "Preserves the original content",
             "home.heroDesc": "Translate manga pages in place with AI, colored text support, and multiple languages.",
             "home.plan.freeQuotaTitle": "100 img/week included.",
             "home.plan.freeOr": "or",
@@ -1915,6 +1921,16 @@
             "home.plan.freeByokTestingNote": "Lightweight text box rendering."
         },
         zh_CN: {
+            "try.uploadImage": "上传图片试译",
+            "home.brandSubtitle": "无审查漫画翻译器",
+            "home.heroTitle": "直接在浏览器里看生肉漫画",
+            "home.featuresHeading": "功能特色",
+            "home.feature.ocrTitle": "文字识别",
+            "home.feature.ocrDesc": "识别对话气泡和页面其他位置的文字。",
+            "home.feature.uncensoredTitle": "无审查翻译",
+            "home.uncensored": "保留原作内容",
+            "home.feature.cleanTitle": "原位翻译",
+            "home.feature.cleanDesc": "直接在原来的分镜中阅读译文。",
             "home.heroDesc": "用 AI 直接在页面内翻译漫画，支持彩色文字和多种语言。",
             "home.plan.freeQuotaTitle": "包含 100 图/周。",
             "home.plan.freeOr": "或",
@@ -1924,6 +1940,16 @@
             "home.plan.freeByokTestingNote": "轻量级文字框渲染。"
         },
         zh_TW: {
+            "try.uploadImage": "上傳圖片試譯",
+            "home.brandSubtitle": "無審查漫畫翻譯器",
+            "home.heroTitle": "直接在瀏覽器裡看生肉漫畫",
+            "home.featuresHeading": "功能特色",
+            "home.feature.ocrTitle": "文字辨識",
+            "home.feature.ocrDesc": "辨識對話框和頁面其他位置的文字。",
+            "home.feature.uncensoredTitle": "無審查翻譯",
+            "home.uncensored": "保留原作內容",
+            "home.feature.cleanTitle": "原位翻譯",
+            "home.feature.cleanDesc": "直接在原來的分鏡中閱讀譯文。",
             "home.heroDesc": "用 AI 直接在頁面內翻譯漫畫，支援彩色文字和多種語言。",
             "home.plan.freeQuotaTitle": "包含 100 張/週。",
             "home.plan.freeOr": "或",
@@ -1933,6 +1959,16 @@
             "home.plan.freeByokTestingNote": "輕量級文字框渲染。"
         },
         ja: {
+            "try.uploadImage": "画像をアップロードして翻訳",
+            "home.brandSubtitle": "無検閲のマンガ翻訳ツール",
+            "home.heroTitle": "原語のマンガをブラウザでそのまま読もう",
+            "home.featuresHeading": "機能",
+            "home.feature.ocrTitle": "文字認識",
+            "home.feature.ocrDesc": "吹き出しの中やページ全体の文字を読み取ります。",
+            "home.feature.uncensoredTitle": "無検閲翻訳",
+            "home.uncensored": "原作の内容をそのまま保ちます",
+            "home.feature.cleanTitle": "コマ内翻訳",
+            "home.feature.cleanDesc": "元のコマでそのまま訳文を読めます。",
             "home.heroDesc": "AIでマンガページをその場で翻訳。カラー文字と多言語に対応。",
             "home.plan.freeQuotaTitle": "100枚/週が含まれます。",
             "home.plan.freeOr": "または",
@@ -1942,6 +1978,16 @@
             "home.plan.freeByokTestingNote": "軽量テキストボックス描画。"
         },
         ko: {
+            "try.uploadImage": "이미지 업로드해 번역하기",
+            "home.brandSubtitle": "무검열 만화 번역기",
+            "home.heroTitle": "브라우저에서 원어 만화 바로 읽기",
+            "home.featuresHeading": "주요 기능",
+            "home.feature.ocrTitle": "문자 인식",
+            "home.feature.ocrDesc": "말풍선 안과 페이지 곳곳의 글자를 인식합니다.",
+            "home.feature.uncensoredTitle": "무검열 번역",
+            "home.uncensored": "원작의 내용을 그대로 보존합니다",
+            "home.feature.cleanTitle": "원래 위치에 번역",
+            "home.feature.cleanDesc": "원래 만화 컷에서 바로 번역문을 읽을 수 있습니다.",
             "home.heroDesc": "AI로 만화 페이지를 페이지 안에서 바로 번역하고, 컬러 텍스트와 여러 언어를 지원합니다.",
             "home.plan.freeQuotaTitle": "주 100장이 포함됩니다.",
             "home.plan.freeOr": "또는",
@@ -1951,6 +1997,16 @@
             "home.plan.freeByokTestingNote": "경량 텍스트 박스 렌더링."
         },
         de: {
+            "try.uploadImage": "Bild zum Übersetzen hochladen",
+            "home.brandSubtitle": "Manga-Übersetzer ohne Zensur",
+            "home.heroTitle": "Manga im Original direkt im Browser lesen",
+            "home.featuresHeading": "Funktionen",
+            "home.feature.ocrTitle": "Texterkennung",
+            "home.feature.ocrDesc": "Erkennt Schrift in Sprechblasen und auf der übrigen Seite.",
+            "home.feature.uncensoredTitle": "Unzensiert",
+            "home.uncensored": "Bewahrt den ursprünglichen Inhalt",
+            "home.feature.cleanTitle": "Übersetzung direkt im Bild",
+            "home.feature.cleanDesc": "Lies die Übersetzung direkt in den Originalpanels.",
             "home.heroDesc": "Übersetze Manga-Seiten direkt auf der Seite mit KI, Unterstützung für farbigen Text und mehreren Sprachen.",
             "home.plan.freeQuotaTitle": "100 Bilder/Woche enthalten.",
             "home.plan.freeOr": "oder",
@@ -1960,6 +2016,16 @@
             "home.plan.freeByokTestingNote": "Leichtgewichtiges Textfeld-Rendering."
         },
         es: {
+            "try.uploadImage": "Subir imagen para traducir",
+            "home.brandSubtitle": "traductor de manga sin censura",
+            "home.heroTitle": "Lee manga en versión original directamente en tu navegador",
+            "home.featuresHeading": "Funciones",
+            "home.feature.ocrTitle": "Reconocimiento de texto",
+            "home.feature.ocrDesc": "Detecta el texto de los globos de diálogo y del resto de la página.",
+            "home.feature.uncensoredTitle": "Sin censura",
+            "home.uncensored": "Conserva el contenido original",
+            "home.feature.cleanTitle": "Traducción en la viñeta",
+            "home.feature.cleanDesc": "Lee la traducción directamente en las viñetas originales.",
             "home.heroDesc": "Traduce páginas de manga en la propia página con IA, compatibilidad con texto en color y varios idiomas.",
             "home.plan.freeQuotaTitle": "100 imágenes/semana incluidas.",
             "home.plan.freeOr": "o",
@@ -1969,6 +2035,16 @@
             "home.plan.freeByokTestingNote": "Renderizado ligero de cuadros de texto."
         },
         fr: {
+            "try.uploadImage": "Importer une image à traduire",
+            "home.brandSubtitle": "traducteur de mangas sans censure",
+            "home.heroTitle": "Lisez vos mangas en version originale directement dans votre navigateur",
+            "home.featuresHeading": "Fonctionnalités",
+            "home.feature.ocrTitle": "Reconnaissance de texte",
+            "home.feature.ocrDesc": "Détecte le texte dans les bulles et sur le reste de la page.",
+            "home.feature.uncensoredTitle": "Sans censure",
+            "home.uncensored": "Préserve le contenu d’origine",
+            "home.feature.cleanTitle": "Traduction dans les cases",
+            "home.feature.cleanDesc": "Lisez la traduction directement dans les cases d’origine.",
             "home.heroDesc": "Traduisez les pages de manga sur place avec l’IA, la prise en charge du texte coloré et plusieurs langues.",
             "home.plan.freeQuotaTitle": "100 images/semaine incluses.",
             "home.plan.freeOr": "ou",
@@ -1978,6 +2054,16 @@
             "home.plan.freeByokTestingNote": "Rendu léger des zones de texte."
         },
         it: {
+            "try.uploadImage": "Carica un’immagine da tradurre",
+            "home.brandSubtitle": "traduttore di manga senza censura",
+            "home.heroTitle": "Leggi i manga in lingua originale direttamente nel tuo browser",
+            "home.featuresHeading": "Funzioni",
+            "home.feature.ocrTitle": "Riconoscimento del testo",
+            "home.feature.ocrDesc": "Rileva il testo nei balloon e nel resto della pagina.",
+            "home.feature.uncensoredTitle": "Senza censura",
+            "home.uncensored": "Mantiene il contenuto originale",
+            "home.feature.cleanTitle": "Traduzione nelle vignette",
+            "home.feature.cleanDesc": "Leggi la traduzione direttamente nelle vignette originali.",
             "home.heroDesc": "Traduci le pagine manga direttamente nella pagina con IA, supporto per testo colorato e più lingue.",
             "home.plan.freeQuotaTitle": "100 immagini/settimana incluse.",
             "home.plan.freeOr": "oppure",
@@ -1987,6 +2073,16 @@
             "home.plan.freeByokTestingNote": "Rendering leggero dei riquadri di testo."
         },
         pl: {
+            "try.uploadImage": "Prześlij obraz do tłumaczenia",
+            "home.brandSubtitle": "tłumacz mangi bez cenzury",
+            "home.heroTitle": "Czytaj mangę w oryginale prosto w przeglądarce",
+            "home.featuresHeading": "Funkcje",
+            "home.feature.ocrTitle": "Rozpoznawanie tekstu",
+            "home.feature.ocrDesc": "Rozpoznaje napisy w dymkach i na pozostałej części strony.",
+            "home.feature.uncensoredTitle": "Bez cenzury",
+            "home.uncensored": "Zachowuje oryginalną treść",
+            "home.feature.cleanTitle": "Tłumaczenie w kadrze",
+            "home.feature.cleanDesc": "Czytaj tłumaczenie bezpośrednio w oryginalnych kadrach.",
             "home.heroDesc": "Tłumacz strony mangi bezpośrednio na stronie dzięki AI, obsłudze kolorowego tekstu i wielu językom.",
             "home.plan.freeQuotaTitle": "100 obrazów/tydzień w cenie.",
             "home.plan.freeOr": "lub",
@@ -1996,6 +2092,16 @@
             "home.plan.freeByokTestingNote": "Lekkie renderowanie pól tekstowych."
         },
         pt: {
+            "try.uploadImage": "Carregar imagem para traduzir",
+            "home.brandSubtitle": "tradutor de manga sem censura",
+            "home.heroTitle": "Leia manga no original diretamente no navegador",
+            "home.featuresHeading": "Funcionalidades",
+            "home.feature.ocrTitle": "Reconhecimento de texto",
+            "home.feature.ocrDesc": "Deteta o texto nos balões de fala e no resto da página.",
+            "home.feature.uncensoredTitle": "Sem censura",
+            "home.uncensored": "Preserva o conteúdo original",
+            "home.feature.cleanTitle": "Tradução nas vinhetas",
+            "home.feature.cleanDesc": "Leia a tradução diretamente nas vinhetas originais.",
             "home.heroDesc": "Traduza páginas de mangá diretamente na página com IA, suporte a texto colorido e vários idiomas.",
             "home.plan.freeQuotaTitle": "100 imagens/semana incluídas.",
             "home.plan.freeOr": "ou",
@@ -2005,6 +2111,16 @@
             "home.plan.freeByokTestingNote": "Renderização leve de caixas de texto."
         },
         pt_BR: {
+            "try.uploadImage": "Enviar imagem para traduzir",
+            "home.brandSubtitle": "tradutor de mangá sem censura",
+            "home.heroTitle": "Leia mangá no original direto no navegador",
+            "home.featuresHeading": "Recursos",
+            "home.feature.ocrTitle": "Reconhecimento de texto",
+            "home.feature.ocrDesc": "Detecta o texto nos balões de fala e no restante da página.",
+            "home.feature.uncensoredTitle": "Sem censura",
+            "home.uncensored": "Preserva o conteúdo original",
+            "home.feature.cleanTitle": "Tradução nos quadrinhos",
+            "home.feature.cleanDesc": "Leia a tradução diretamente nos quadros originais.",
             "home.heroDesc": "Traduza páginas de mangá diretamente na página com IA, suporte a texto colorido e vários idiomas.",
             "home.plan.freeQuotaTitle": "100 imagens/semana incluídas.",
             "home.plan.freeOr": "ou",
@@ -2014,6 +2130,16 @@
             "home.plan.freeByokTestingNote": "Renderização leve de caixas de texto."
         },
         ru: {
+            "try.uploadImage": "Загрузить изображение для перевода",
+            "home.brandSubtitle": "переводчик манги без цензуры",
+            "home.heroTitle": "Читайте мангу в оригинале прямо в браузере",
+            "home.featuresHeading": "Возможности",
+            "home.feature.ocrTitle": "Распознавание текста",
+            "home.feature.ocrDesc": "Распознаёт надписи в речевых облачках и на остальной странице.",
+            "home.feature.uncensoredTitle": "Без цензуры",
+            "home.uncensored": "Сохраняет исходное содержание",
+            "home.feature.cleanTitle": "Перевод прямо в кадре",
+            "home.feature.cleanDesc": "Читайте перевод прямо в оригинальных кадрах.",
             "home.heroDesc": "Переводите страницы манги прямо на странице с помощью ИИ, поддержкой цветного текста и нескольких языков.",
             "home.plan.freeQuotaTitle": "Включено 100 изображений/неделю.",
             "home.plan.freeOr": "или",
@@ -2023,6 +2149,16 @@
             "home.plan.freeByokTestingNote": "Облегчённая отрисовка текстовых блоков."
         },
         th: {
+            "try.uploadImage": "อัปโหลดภาพเพื่อแปล",
+            "home.brandSubtitle": "เครื่องมือแปลมังงะแบบไม่เซ็นเซอร์",
+            "home.heroTitle": "อ่านมังงะต้นฉบับได้เลยในเบราว์เซอร์",
+            "home.featuresHeading": "ฟีเจอร์",
+            "home.feature.ocrTitle": "การรู้จำข้อความ",
+            "home.feature.ocrDesc": "ตรวจจับตัวอักษรในกรอบคำพูดและทั่วทั้งหน้า",
+            "home.feature.uncensoredTitle": "ไม่เซ็นเซอร์",
+            "home.uncensored": "คงเนื้อหาต้นฉบับไว้",
+            "home.feature.cleanTitle": "แปลในช่องการ์ตูน",
+            "home.feature.cleanDesc": "อ่านคำแปลได้เลยในช่องการ์ตูนต้นฉบับ",
             "home.heroDesc": "แปลหน้ามังงะบนหน้าเดิมด้วย AI รองรับข้อความสีและหลายภาษา",
             "home.plan.freeQuotaTitle": "รวม 100 ภาพ/สัปดาห์",
             "home.plan.freeOr": "หรือ",
@@ -2032,6 +2168,16 @@
             "home.plan.freeByokTestingNote": "การแสดงกล่องข้อความแบบเบา"
         },
         vi: {
+            "try.uploadImage": "Tải ảnh lên để dịch",
+            "home.brandSubtitle": "công cụ dịch manga không kiểm duyệt",
+            "home.heroTitle": "Đọc manga bản gốc ngay trên trình duyệt",
+            "home.featuresHeading": "Tính năng",
+            "home.feature.ocrTitle": "Nhận dạng văn bản",
+            "home.feature.ocrDesc": "Nhận dạng chữ trong bóng thoại và trên toàn trang.",
+            "home.feature.uncensoredTitle": "Không kiểm duyệt",
+            "home.uncensored": "Giữ nguyên nội dung gốc",
+            "home.feature.cleanTitle": "Dịch tại chỗ",
+            "home.feature.cleanDesc": "Đọc bản dịch ngay trong các khung truyện gốc.",
             "home.heroDesc": "Dịch trang manga ngay trên trang bằng AI, hỗ trợ chữ màu và nhiều ngôn ngữ.",
             "home.plan.freeQuotaTitle": "Bao gồm 100 ảnh/tuần.",
             "home.plan.freeOr": "hoặc",
@@ -2041,6 +2187,16 @@
             "home.plan.freeByokTestingNote": "Hiển thị hộp văn bản nhẹ."
         },
         id: {
+            "try.uploadImage": "Unggah gambar untuk diterjemahkan",
+            "home.brandSubtitle": "penerjemah manga tanpa sensor",
+            "home.heroTitle": "Baca manga versi asli langsung di browser",
+            "home.featuresHeading": "Fitur",
+            "home.feature.ocrTitle": "Pengenalan teks",
+            "home.feature.ocrDesc": "Mendeteksi tulisan di dalam balon dialog dan di seluruh halaman.",
+            "home.feature.uncensoredTitle": "Tanpa sensor",
+            "home.uncensored": "Mempertahankan isi aslinya",
+            "home.feature.cleanTitle": "Terjemahan di dalam panel",
+            "home.feature.cleanDesc": "Baca terjemahan langsung di panel aslinya.",
             "home.heroDesc": "Terjemahkan halaman manga langsung di halaman dengan AI, dukungan teks berwarna, dan banyak bahasa.",
             "home.plan.freeQuotaTitle": "Termasuk 100 gambar/minggu.",
             "home.plan.freeOr": "atau",
@@ -2050,6 +2206,16 @@
             "home.plan.freeByokTestingNote": "Rendering kotak teks ringan."
         },
         ar: {
+            "try.uploadImage": "ارفع صورة لترجمتها",
+            "home.brandSubtitle": "مترجم مانغا بلا رقابة",
+            "home.heroTitle": "اقرأ المانغا بلغتها الأصلية مباشرة في متصفحك",
+            "home.featuresHeading": "الميزات",
+            "home.feature.ocrTitle": "التعرّف على النص",
+            "home.feature.ocrDesc": "يرصد الكتابة داخل فقاعات الحوار وفي سائر أنحاء الصفحة.",
+            "home.feature.uncensoredTitle": "بلا رقابة",
+            "home.uncensored": "يحافظ على المحتوى الأصلي",
+            "home.feature.cleanTitle": "الترجمة في موضعها",
+            "home.feature.cleanDesc": "اقرأ الترجمة مباشرة داخل إطارات المانغا الأصلية.",
             "home.heroDesc": "ترجم صفحات المانغا داخل الصفحة باستخدام الذكاء الاصطناعي، مع دعم النصوص الملوّنة وعدة لغات.",
             "home.plan.freeQuotaTitle": "يتضمن 100 صورة/أسبوع.",
             "home.plan.freeOr": "أو",
@@ -2059,6 +2225,16 @@
             "home.plan.freeByokTestingNote": "عرض خفيف لمربعات النص."
         },
         hi: {
+            "try.uploadImage": "अनुवाद के लिए चित्र अपलोड करें",
+            "home.brandSubtitle": "बिना सेंसर वाला मंगा अनुवादक",
+            "home.heroTitle": "मंगा उसकी मूल भाषा में सीधे अपने ब्राउज़र में पढ़ें",
+            "home.featuresHeading": "विशेषताएँ",
+            "home.feature.ocrTitle": "पाठ की पहचान",
+            "home.feature.ocrDesc": "संवाद के बुलबुलों और पूरे पन्ने पर लिखे अक्षरों को पहचानता है।",
+            "home.feature.uncensoredTitle": "बिना सेंसर के",
+            "home.uncensored": "मूल सामग्री बरकरार रखता है",
+            "home.feature.cleanTitle": "पैनल में अनुवाद",
+            "home.feature.cleanDesc": "अनुवाद सीधे मूल पैनल में पढ़ें।",
             "home.heroDesc": "AI के साथ मंगा पेजों को उसी पेज पर अनुवाद करें, रंगीन टेक्स्ट और कई भाषाओं के समर्थन के साथ।",
             "home.plan.freeQuotaTitle": "100 चित्र/सप्ताह शामिल।",
             "home.plan.freeOr": "या",
@@ -2076,6 +2252,8 @@
 
     const QA_TRANSLATIONS = {
         en: {
+            "home.qa.free.question": "How can I use it for free?",
+            "home.qa.free.answer": "Enable Google Vision API mode in the extension to use Google Vision’s free image recognition quota and Kanfan’s free translation.",
             "home.qaEyebrow": "Q&A",
             "home.qaTitle": "Questions and answers",
             "home.qa.googleVisionKey.question": "How to create a Google Vision Cloud API key?",
@@ -2083,6 +2261,8 @@
             "home.qa.googleVisionKey.restrictions": "When creating the API key, set Application restrictions to None."
         },
         zh_CN: {
+            "home.qa.free.question": "如何免费使用？",
+            "home.qa.free.answer": "在扩展中开启 Google Vision API 模式，即可使用 Google Vision 的免费图像识别额度和 Kanfan 的免费翻译功能。",
             "home.qaEyebrow": "\u95ee\u7b54",
             "home.qaTitle": "\u5e38\u89c1\u95ee\u9898",
             "home.qa.googleVisionKey.question": "\u5982\u4f55\u521b\u5efa Google Vision Cloud API key\uff1f",
@@ -2090,6 +2270,8 @@
             "home.qa.googleVisionKey.restrictions": "\u521b\u5efa API key \u65f6\uff0c\u5c06 Application restrictions \u9009\u62e9\u4e3a None\u3002"
         },
         zh_TW: {
+            "home.qa.free.question": "如何免費使用？",
+            "home.qa.free.answer": "在擴充功能中開啟 Google Vision API 模式，即可使用 Google Vision 的免費圖片辨識額度和 Kanfan 的免費翻譯功能。",
             "home.qaEyebrow": "\u554f\u7b54",
             "home.qaTitle": "\u5e38\u898b\u554f\u984c",
             "home.qa.googleVisionKey.question": "\u5982\u4f55\u5efa\u7acb Google Vision Cloud API key\uff1f",
@@ -2097,6 +2279,8 @@
             "home.qa.googleVisionKey.restrictions": "\u5efa\u7acb API key \u6642\uff0c\u5c07 Application restrictions \u9078\u64c7\u70ba None\u3002"
         },
         ja: {
+            "home.qa.free.question": "無料で使うには？",
+            "home.qa.free.answer": "拡張機能で Google Vision API モードを有効にすると、Google Vision の画像認識の無料枠と Kanfan の無料翻訳を利用できます。",
             "home.qaEyebrow": "Q&A",
             "home.qaTitle": "\u3088\u304f\u3042\u308b\u8cea\u554f",
             "home.qa.googleVisionKey.question": "Google Vision Cloud API key \u306f\u3069\u306e\u3088\u3046\u306b\u4f5c\u6210\u3057\u307e\u3059\u304b\uff1f",
@@ -2104,6 +2288,8 @@
             "home.qa.googleVisionKey.restrictions": "API key \u3092\u4f5c\u6210\u3059\u308b\u969b\u306f\u3001Application restrictions \u3092 None \u306b\u8a2d\u5b9a\u3057\u3066\u304f\u3060\u3055\u3044\u3002"
         },
         ko: {
+            "home.qa.free.question": "무료로 사용하려면 어떻게 하나요?",
+            "home.qa.free.answer": "확장 프로그램에서 Google Vision API 모드를 켜면 Google Vision의 무료 이미지 인식 할당량과 Kanfan의 무료 번역을 사용할 수 있습니다.",
             "home.qaEyebrow": "Q&A",
             "home.qaTitle": "\uc790\uc8fc \ubb3b\ub294 \uc9c8\ubb38",
             "home.qa.googleVisionKey.question": "Google Vision Cloud API key\ub294 \uc5b4\ub5bb\uac8c \ub9cc\ub4dc\ub098\uc694?",
@@ -2111,6 +2297,8 @@
             "home.qa.googleVisionKey.restrictions": "API key\ub97c \ub9cc\ub4e4 \ub54c Application restrictions\ub97c None\uc73c\ub85c \uc124\uc815\ud558\uc138\uc694."
         },
         de: {
+            "home.qa.free.question": "Wie kann ich Kanfan kostenlos nutzen?",
+            "home.qa.free.answer": "Aktiviere in der Erweiterung den Google Vision API-Modus. Damit nutzt du das kostenlose Kontingent für Bilderkennung von Google Vision und die kostenlose Übersetzung von Kanfan.",
             "home.qaEyebrow": "FAQ",
             "home.qaTitle": "Fragen und Antworten",
             "home.qa.googleVisionKey.question": "Wie erstellt man einen Google Vision Cloud API key?",
@@ -2118,6 +2306,8 @@
             "home.qa.googleVisionKey.restrictions": "Setze beim Erstellen des API key Application restrictions auf None."
         },
         es: {
+            "home.qa.free.question": "¿Cómo puedo usarlo gratis?",
+            "home.qa.free.answer": "Activa el modo API de Google Vision en la extensión para usar la cuota gratuita de reconocimiento de imágenes de Google Vision y la traducción gratuita de Kanfan.",
             "home.qaEyebrow": "Preguntas",
             "home.qaTitle": "Preguntas y respuestas",
             "home.qa.googleVisionKey.question": "\u00bfC\u00f3mo crear una Google Vision Cloud API key?",
@@ -2125,6 +2315,8 @@
             "home.qa.googleVisionKey.restrictions": "Al crear la API key, configura Application restrictions como None."
         },
         fr: {
+            "home.qa.free.question": "Comment utiliser Kanfan gratuitement ?",
+            "home.qa.free.answer": "Activez le mode API Google Vision dans l’extension pour utiliser le quota gratuit de reconnaissance d’images de Google Vision et la traduction gratuite de Kanfan.",
             "home.qaEyebrow": "FAQ",
             "home.qaTitle": "Questions et r\u00e9ponses",
             "home.qa.googleVisionKey.question": "Comment cr\u00e9er une Google Vision Cloud API key ?",
@@ -2132,6 +2324,8 @@
             "home.qa.googleVisionKey.restrictions": "Lors de la cr\u00e9ation de l'API key, d\u00e9finissez Application restrictions sur None."
         },
         it: {
+            "home.qa.free.question": "Come posso usarlo gratis?",
+            "home.qa.free.answer": "Attiva la modalità API di Google Vision nell’estensione per usare la quota gratuita di riconoscimento delle immagini di Google Vision e la traduzione gratuita di Kanfan.",
             "home.qaEyebrow": "FAQ",
             "home.qaTitle": "Domande e risposte",
             "home.qa.googleVisionKey.question": "Come creare una Google Vision Cloud API key?",
@@ -2139,6 +2333,8 @@
             "home.qa.googleVisionKey.restrictions": "Quando crei l'API key, imposta Application restrictions su None."
         },
         pl: {
+            "home.qa.free.question": "Jak korzystać z Kanfan za darmo?",
+            "home.qa.free.answer": "Włącz tryb Google Vision API w rozszerzeniu, aby korzystać z bezpłatnego limitu rozpoznawania obrazów w Google Vision i bezpłatnego tłumaczenia w Kanfan.",
             "home.qaEyebrow": "FAQ",
             "home.qaTitle": "Pytania i odpowiedzi",
             "home.qa.googleVisionKey.question": "Jak utworzy\u0107 Google Vision Cloud API key?",
@@ -2146,6 +2342,8 @@
             "home.qa.googleVisionKey.restrictions": "Podczas tworzenia API key ustaw Application restrictions na None."
         },
         pt: {
+            "home.qa.free.question": "Como posso usar o Kanfan gratuitamente?",
+            "home.qa.free.answer": "Ative o modo Google Vision API na extensão para usar a quota gratuita de reconhecimento de imagens do Google Vision e a tradução gratuita do Kanfan.",
             "home.qaEyebrow": "FAQ",
             "home.qaTitle": "Perguntas e respostas",
             "home.qa.googleVisionKey.question": "Como criar uma Google Vision Cloud API key?",
@@ -2153,6 +2351,8 @@
             "home.qa.googleVisionKey.restrictions": "Ao criar a API key, defina Application restrictions como None."
         },
         pt_BR: {
+            "home.qa.free.question": "Como posso usar o Kanfan de graça?",
+            "home.qa.free.answer": "Ative o modo Google Vision API na extensão para usar a cota gratuita de reconhecimento de imagens do Google Vision e a tradução gratuita do Kanfan.",
             "home.qaEyebrow": "FAQ",
             "home.qaTitle": "Perguntas e respostas",
             "home.qa.googleVisionKey.question": "Como criar uma Google Vision Cloud API key?",
@@ -2160,6 +2360,8 @@
             "home.qa.googleVisionKey.restrictions": "Ao criar a API key, defina Application restrictions como None."
         },
         ru: {
+            "home.qa.free.question": "Как пользоваться Kanfan бесплатно?",
+            "home.qa.free.answer": "Включите режим Google Vision API в расширении, чтобы использовать бесплатную квоту Google Vision на распознавание изображений и бесплатный перевод Kanfan.",
             "home.qaEyebrow": "FAQ",
             "home.qaTitle": "\u0412\u043e\u043f\u0440\u043e\u0441\u044b \u0438 \u043e\u0442\u0432\u0435\u0442\u044b",
             "home.qa.googleVisionKey.question": "\u041a\u0430\u043a \u0441\u043e\u0437\u0434\u0430\u0442\u044c Google Vision Cloud API key?",
@@ -2167,6 +2369,8 @@
             "home.qa.googleVisionKey.restrictions": "\u041f\u0440\u0438 \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u0438 API key \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u0435 Application restrictions \u0432 None."
         },
         th: {
+            "home.qa.free.question": "ใช้งานฟรีได้อย่างไร",
+            "home.qa.free.answer": "เปิดโหมด Google Vision API ในส่วนขยายเพื่อใช้โควตาการจดจำรูปภาพฟรีของ Google Vision และใช้บริการแปลฟรีของ Kanfan",
             "home.qaEyebrow": "Q&A",
             "home.qaTitle": "\u0e04\u0e33\u0e16\u0e32\u0e21\u0e41\u0e25\u0e30\u0e04\u0e33\u0e15\u0e2d\u0e1a",
             "home.qa.googleVisionKey.question": "\u0e08\u0e30\u0e2a\u0e23\u0e49\u0e32\u0e07 Google Vision Cloud API key \u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?",
@@ -2174,6 +2378,8 @@
             "home.qa.googleVisionKey.restrictions": "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e2a\u0e23\u0e49\u0e32\u0e07 API key \u0e43\u0e2b\u0e49\u0e15\u0e31\u0e49\u0e07 Application restrictions \u0e40\u0e1b\u0e47\u0e19 None."
         },
         vi: {
+            "home.qa.free.question": "Làm sao để dùng miễn phí?",
+            "home.qa.free.answer": "Bật chế độ Google Vision API trong tiện ích để dùng hạn mức nhận dạng hình ảnh miễn phí của Google Vision và tính năng dịch miễn phí của Kanfan.",
             "home.qaEyebrow": "FAQ",
             "home.qaTitle": "C\u00e2u h\u1ecfi v\u00e0 c\u00e2u tr\u1ea3 l\u1eddi",
             "home.qa.googleVisionKey.question": "C\u00e1ch t\u1ea1o Google Vision Cloud API key?",
@@ -2181,6 +2387,8 @@
             "home.qa.googleVisionKey.restrictions": "Khi t\u1ea1o API key, h\u00e3y \u0111\u1eb7t Application restrictions th\u00e0nh None."
         },
         id: {
+            "home.qa.free.question": "Bagaimana cara menggunakannya secara gratis?",
+            "home.qa.free.answer": "Aktifkan mode Google Vision API di ekstensi untuk menggunakan kuota pengenalan gambar gratis dari Google Vision dan terjemahan gratis dari Kanfan.",
             "home.qaEyebrow": "Tanya Jawab",
             "home.qaTitle": "Pertanyaan dan jawaban",
             "home.qa.googleVisionKey.question": "Bagaimana cara membuat Google Vision Cloud API key?",
@@ -2188,6 +2396,8 @@
             "home.qa.googleVisionKey.restrictions": "Saat membuat API key, atur Application restrictions ke None."
         },
         ar: {
+            "home.qa.free.question": "كيف أستخدم Kanfan مجانًا؟",
+            "home.qa.free.answer": "فعّل وضع Google Vision API في الإضافة لاستخدام حصة Google Vision المجانية للتعرّف على الصور والاستفادة من الترجمة المجانية في Kanfan.",
             "home.qaEyebrow": "\u0623\u0633\u0626\u0644\u0629 \u0648\u0623\u062c\u0648\u0628\u0629",
             "home.qaTitle": "\u0623\u0633\u0626\u0644\u0629 \u0648\u0623\u062c\u0648\u0628\u0629",
             "home.qa.googleVisionKey.question": "\u0643\u064a\u0641 \u062a\u0646\u0634\u0626 Google Vision Cloud API key\u061f",
@@ -2195,6 +2405,8 @@
             "home.qa.googleVisionKey.restrictions": "\u0639\u0646\u062f \u0625\u0646\u0634\u0627\u0621 API key\u060c \u0627\u0636\u0628\u0637 Application restrictions \u0639\u0644\u0649 None."
         },
         hi: {
+            "home.qa.free.question": "मैं इसे मुफ़्त में कैसे इस्तेमाल करूँ?",
+            "home.qa.free.answer": "एक्सटेंशन में Google Vision API मोड चालू करें। इससे आप Google Vision का मुफ़्त इमेज पहचान कोटा और Kanfan की मुफ़्त अनुवाद सुविधा इस्तेमाल कर सकते हैं।",
             "home.qaEyebrow": "Q&A",
             "home.qaTitle": "\u092a\u094d\u0930\u0936\u094d\u0928 \u0914\u0930 \u0909\u0924\u094d\u0924\u0930",
             "home.qa.googleVisionKey.question": "Google Vision Cloud API key \u0915\u0948\u0938\u0947 \u092c\u0928\u093e\u090f\u0902?",
@@ -2625,6 +2837,10 @@
 
     function apply() {
         document.documentElement.lang = getLang();
+        if (document.body?.classList.contains("landing-page")) {
+            document.title = "Kanfan - " + tr("home.brandSubtitle");
+            document.querySelector('meta[property="og:title"]')?.setAttribute("content", document.title);
+        }
         document.querySelectorAll('[data-i18n]').forEach((el)=>{ el.textContent = tr(el.dataset.i18n); });
         document.querySelectorAll('[data-i18n-placeholder]').forEach((el)=>{ el.placeholder = tr(el.dataset.i18nPlaceholder); });
         document.querySelectorAll('[data-i18n-title]').forEach((el)=>{ el.title = tr(el.dataset.i18nTitle); });

@@ -436,7 +436,7 @@
         if (els.file) els.file.disabled = working;
         if (els.dropzone) els.dropzone.classList.toggle("is-working", working);
         if (els.uploadLabel) {
-            els.uploadLabel.textContent = working ? t("try.status.translating") : t("try.dropTitle");
+            els.uploadLabel.textContent = working ? t("try.status.translating") : t("try.uploadImage");
         }
         if (els.submit) {
             els.submit.disabled = working || !state.file;
@@ -563,7 +563,7 @@
         renderTextList([]);
         renderQuota(null);
         setQuotaActions(false);
-        setMessage("", t("try.status.ready"));
+        setMessage("", "");
         setWorking(false);
         return true;
     }
